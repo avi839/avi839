@@ -1,14 +1,14 @@
 <div align="center">
 
-![Shanmukha K D — AI/ML engineer](./assets/hero.svg?v=1)
+![Shanmukha K D — AI/ML engineer](./hero.svg?v=1)
 
-![Beyond the code](./assets/about-life.svg?v=1)
+![Beyond the code](./about-life.svg?v=1)
 
-![Stack](./assets/stack.svg?v=1)
+![Stack](./stack.svg?v=1)
 
-![ID badge](./assets/id-dashboard.svg?v=1)
+![ID badge](./id-dashboard.svg?v=1)
 
-![Connect](./assets/connect.svg?v=1)
+![Connect](./connect.svg?v=1)
 
 ### Let's build something
 
